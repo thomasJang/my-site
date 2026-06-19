@@ -17,7 +17,6 @@ export default function App() {
           <p>이 페이지는 전면 재제작된 초기 인덱스 화면입니다.</p>
         </section>
       </main>
-      <footer className="app-footer">© {new Date().getFullYear()} My Site</footer>
     </div>
   )
 }
